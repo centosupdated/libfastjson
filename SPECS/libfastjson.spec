@@ -1,6 +1,6 @@
 Name:		libfastjson
-Version:	0.99.8
-Release:	2%{?dist}
+Version:	0.99.9
+Release:	1%{?dist}
 Summary:	A JSON implementation in C
 License:	MIT
 URL:		https://github.com/rsyslog/libfastjson
@@ -61,6 +61,10 @@ make V=1 check
 %{_libdir}/pkgconfig/libfastjson.pc
 
 %changelog
+* Thu Apr 22 2021 Attila Lakatos <alakatos@redhat.com> - 0.99.9-1
+- rebase to v0.99.9
+Resolves: rhbz#1936807
+
 * Wed Feb 07 2018 Fedora Release Engineering <releng@fedoraproject.org> - 0.99.8-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
